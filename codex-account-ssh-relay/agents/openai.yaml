@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Account SSH Relay"
+  short_description: "Relay an authenticated Codex session to an offline SSH host"
+  default_prompt: "Use $codex-account-ssh-relay to set up or diagnose Codex access on an offline SSH server through my authenticated machine."
